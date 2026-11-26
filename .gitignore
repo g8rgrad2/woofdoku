@@ -1,0 +1,9 @@
+# Godot editor cache and build output
+.godot/
+build/
+
+# Test output (regenerate with the scripts in tests/)
+tests/shot_*.png
+tests/shot_*.png.import
+tests/screenshot.png.import
+tests/sounds/
